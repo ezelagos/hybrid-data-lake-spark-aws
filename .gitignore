@@ -1,0 +1,7 @@
+logs/
+data/lake
+.env
+__pycache__/
+*.pyc
+dags/data_lake/
+dags/data_lake/
